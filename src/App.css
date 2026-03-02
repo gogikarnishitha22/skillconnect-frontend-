@@ -1,0 +1,182 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Main Wrapper */
+.main-wrapper {
+  min-height: 100vh;   /* Full screen height */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;   /* Perfect vertical center */
+  padding: 20px;
+}
+
+/* Header */
+.app-header {
+  text-align: center;
+  margin-bottom: 25px;
+  color: white;
+}
+
+.app-header h1 {
+  font-size: 42px;
+  margin: 0;
+  letter-spacing: 3px;
+}
+
+.app-header p {
+  margin-top: 8px;
+  font-size: 15px;
+  color: #ddd;
+}
+
+/* Form Card */
+.content-box {
+  background: white;
+  width: 380px;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+/* Form Layout */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input,
+select {
+  padding: 10px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Button */
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background-color: #203a43;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #0f2027;
+}
+
+/* Title inside card */
+h2 {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+/* Password Field */
+.password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-field input {
+  width: 100%;
+  padding-right: 35px;
+}
+
+.eye {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Error */
+.error {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+/* Profile Card */
+.profile-card {
+  background: white;
+  width: 450px;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+.profile-card h2 {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.profile-card input,
+.profile-card select,
+.profile-card textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Photo Upload */
+.photo-upload {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.photo-upload img {
+  margin-top: 10px;
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Skills */
+.skill-section {
+  display: flex;
+  gap: 10px;
+}
+
+.skill-tags {
+  margin-bottom: 14px;
+}
+
+.skill-tags span {
+  display: inline-block;
+  background: #203a43;
+  color: white;
+  padding: 5px 10px;
+  margin: 5px 5px 0 0;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* Button Group */
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.clear-btn {
+  background-color: #ccc;
+  color: black;
+}
+
+.clear-btn:hover {
+  background-color: #999;
+}
